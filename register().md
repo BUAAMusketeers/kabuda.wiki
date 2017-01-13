@@ -1,4 +1,4 @@
-# 函数名：
+# 函数名：register() 用户注册函数
 # 传入参数：
 ##  username
 * 类型：string
