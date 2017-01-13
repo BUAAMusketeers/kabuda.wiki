@@ -1,4 +1,4 @@
-# 函数名：isPhoneExist
+# 函数名：isPhoneExist() 判断手机号是否已经注册函数
 # 传入参数：
 ##  phoneNumber
 * 类型：string
