@@ -1,4 +1,4 @@
-# 函数名：toLogin(String phoneNumber,String password)
+# 函数名：toLogin(String phoneNumber,String password) 登录函数
 # 传入参数：
 ## phoneNumber
 * 类型：string
