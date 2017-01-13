@@ -1,4 +1,4 @@
-# 函数名：getModelList()
+# 函数名：getModelList() 获取机型列表函数
 # 传入参数：
 ##  无
 * 类型：string
