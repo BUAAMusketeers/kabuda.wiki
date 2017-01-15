@@ -28,7 +28,7 @@ keyword|string|关键字|是
                   "vehicle_age": 2015,
                   "tonnage": 20,
                   "sellPrice": 52.4,
-                  "location": "北京"，
+                  "location": "北京",
                   "updateDate": "2016-03-11"
               },
               {
@@ -37,7 +37,7 @@ keyword|string|关键字|是
                   "vehicle_age": 2015,
                   "tonnage": 20,
                   "sellPrice": 52.4,
-                  "location": "北京"，
+                  "location": "北京",
                   "updateDate": "2016-03-11"
               }
          ]
