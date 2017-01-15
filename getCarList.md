@@ -11,6 +11,7 @@ type|int|id|是
 sort|int|ss|是
 limit|int |22|是
 page|int|ss|是
+keyword|string|关键字|是
 
 
 成功返回：
