@@ -18,7 +18,7 @@ page|int|ss|是
 {
     "status": 1000,
     "message": "success",
-    "results": {
+    "result": {
          "total":23,
          data[];
          
