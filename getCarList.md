@@ -22,10 +22,63 @@ keyword|string|关键字|是
     "result": {
          "total": 120,
          "data": [
-              
+              {
+                  "id": 10,
+                  "usedHours": 400,
+                  "vehicle_age": 2015,
+                  "tonnage": 20,
+                  "sellPrice": 52.4,
+                  "location": "北京"，
+                  "updateDate": "2016-03-11"
+              },
+              {
+                  "id": 10,
+                  "usedHours": 400,
+                  "vehicle_age": 2015,
+                  "tonnage": 20,
+                  "sellPrice": 52.4,
+                  "location": "北京"，
+                  "updateDate": "2016-03-11"
+              }
          ]
     }
 }
 ```
 
+### url: /car/getBrandList   `POST`
+品牌列表获取
 
+参数：无
+
+成功返回：
+```json
+{
+    "status": 1000,
+    "message": "success",
+    "data": {
+        "A": ["xxx", "xxx", "xxx"],
+        "B": ["XXX", "xxx", "xxx", "xx"],
+        "....":,
+        "Z": ["xxx", "xxx"]
+    }
+}
+```
+
+### url: /car/getModelList   `POST`
+机型列表获取
+
+参数：无
+
+成功返回：
+```json
+{
+    "status": 1000,
+    "message": "success",
+    "data": {
+        "A": ["xxx", "xxx", "xxx"],
+        "B": ["XXX", "xxx", "xxx", "xx"],
+        "....":,
+        "Z": ["xxx", "xxx"]
+    }
+}
+```
